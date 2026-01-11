@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+}
+body{
+    background:#ececec
+}
+main{
+    display:flex;
+    gap:20px;
+}
+aside{
+    width:400px;
+    height:100vh;
+    overflow-y:auto;
+    padding:30px;
+    display:flex;
+    flex-wrap: wrap;
+    gap:20px;
+    align-content: start;
+}
+aside img{
+    width:150px;
+    padding:10px;
+    background:#FFF;
+    height:150px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:all 0.5 ease;
+}
+aside img:hover{
+    transform:scale(1.05)
+}
+section{
+    flex :  1;
+    height:100vh;
+    overflow:auto;
+    background:#d4d4eb87;
+    border-radius: 40px;
+    padding:30px;
+}
+section img{
+    width:100%;
+    height:100%;
+    border-radius:20px;
+}
